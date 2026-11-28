@@ -185,3 +185,21 @@ figcaption{font-size:13px;color:var(--on-ink-muted)}
   .section{padding-top:64px;padding-bottom:56px}
   .steps li{grid-template-columns:52px 1fr;gap:12px}
 }
+
+/* Pages intérieures illustrées */
+.page-hero.has-img{position:relative;overflow:hidden}
+.page-hero.has-img > img{position:absolute;top:0;right:0;width:58%;height:100%;object-fit:cover}
+.page-hero.has-img::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,27,45,1) 0%,rgba(15,27,45,1) 42%,rgba(15,27,45,.78) 60%,rgba(15,27,45,.12) 88%)}
+.page-hero.has-img .wrap{position:relative;z-index:1;padding-top:104px;padding-bottom:80px}
+.page-hero .credit{margin-top:36px}
+/* Galerie */
+.gallery-wrap{padding-bottom:96px}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;align-items:start;margin-top:8px}
+.gallery figure{align-items:stretch}
+.gallery img{max-width:none;width:100%;aspect-ratio:1/1;object-fit:cover}
+.gallery figcaption{text-align:left}
+@media (max-width:860px){
+  .page-hero.has-img > img{width:100%}
+  .page-hero.has-img::after{background:linear-gradient(180deg,rgba(15,27,45,.55) 0%,rgba(15,27,45,.93) 55%)}
+  .gallery{grid-template-columns:repeat(2,1fr);gap:16px}
+}
