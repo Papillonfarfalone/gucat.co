@@ -13,33 +13,56 @@
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
-<header class="site-header" id="top">
+<div class="utility" aria-label="Accès rapides">
   <div class="wrap">
+    <a href="../expertises/appels-d-offres/honoraires-contact/">Diagnostic DCE en 48 h</a>
+    <a href="mailto:pmcolpin@gucat.co">pmcolpin@gucat.co</a>
+    <span class="lang" title="Versions anglaise et italienne en préparation"><b>FR</b></span>
+  </div>
+</div>
+<header class="site-header" id="top">
+  <div class="wrap bar">
     <a class="brand" href="../" aria-label="Gucat &amp; Co — accueil">
       <img class="emblem" src="../assets/img/logo-embleme-navy.png" alt="" width="44" height="44">
       <img class="wordmark" src="../assets/img/logo-wordmark-navy.png" alt="Gucat &amp; Co" width="150" height="15">
     </a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" onclick="var h=this.closest('.site-header');var o=h.classList.toggle('open');this.setAttribute('aria-expanded',o)">Menu</button>
-    <nav class="nav" id="menu" aria-label="Navigation principale">
-      <div class="dd">
-        <a href="../expertises/">Expertises</a>
-        <div class="dd-menu">
-          <a href="../expertises/appels-d-offres/">Appels d’offres et groupements</a>
-          <a class="sub" href="../expertises/appels-d-offres/methode/">Notre méthode</a>
-          <a class="sub" href="../expertises/appels-d-offres/groupements-execution/">Groupements et exécution</a>
-          <a class="sub" href="../expertises/appels-d-offres/honoraires-contact/">Honoraires et contact</a>
-          <a href="../expertises/restructuring/">Restructuring et ingénierie financière</a>
-        </div>
+    <nav class="nav" aria-label="Navigation principale"><a class="top-link" href="../expertises/" data-door="expertises" aria-haspopup="true" aria-expanded="false" aria-controls="portes">Expertises</a><a class="top-link" href="../analyses/" data-door="analyses" aria-haspopup="true" aria-expanded="false" aria-controls="portes">Analyses</a><a class="top-link" href="../la-maison/" data-door="maison" aria-haspopup="true" aria-expanded="false" aria-controls="portes">La Maison</a></nav>
+    <a class="btn line nav-contact" href="mailto:pmcolpin@gucat.co">Contact</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="portes">Menu</button>
+  </div>
+  <div class="portes" id="portes" hidden>
+    <div class="wrap doors">
+        <section class="door" data-door="expertises">
+          <a class="door-img" href="../expertises/" tabindex="-1" aria-hidden="true"><img src="../assets/img/murs-mentaux-6-vignette.jpg" alt="" width="560" height="315" loading="lazy"></a>
+          <p class="door-num">01</p>
+          <h2 class="door-title"><a href="../expertises/">Expertises <span aria-hidden="true">→</span></a></h2>
+          <p class="door-desc">Appels d’offres et groupements d’entreprises, restructuring et ingénierie financière.</p>
+          <ul><li><a href="../expertises/appels-d-offres/">Appels d’offres et groupements</a></li><li><a href="../expertises/appels-d-offres/methode/">Notre méthode</a></li><li><a href="../expertises/appels-d-offres/groupements-execution/">Groupements et exécution</a></li><li><a href="../expertises/appels-d-offres/honoraires-contact/">Honoraires et contact</a></li><li><a href="../expertises/restructuring/">Restructuring et ingénierie financière</a></li></ul>
+        </section>
+        <section class="door" data-door="analyses">
+          <a class="door-img" href="../analyses/" tabindex="-1" aria-hidden="true"><img src="../assets/img/murs-mentaux-3-vignette.jpg" alt="" width="560" height="315" loading="lazy"></a>
+          <p class="door-num">02</p>
+          <h2 class="door-title"><a href="../analyses/">Analyses <span aria-hidden="true">→</span></a></h2>
+          <p class="door-desc">Visions macroéconomiques, tendances et perspectives sur les marchés.</p>
+          <ul><li><a href="../analyses/#macro">Macro</a></li><li><a href="../analyses/#matieres-premieres">Matières premières</a></li><li><a href="../analyses/#taux-devises">Taux et devises</a></li><li><a href="../analyses/#marches-publics">Marchés publics</a></li></ul>
+        </section>
+        <section class="door" data-door="maison">
+          <a class="door-img" href="../la-maison/" tabindex="-1" aria-hidden="true"><img src="../assets/img/murs-mentaux-4-vignette.jpg" alt="" width="560" height="315" loading="lazy"></a>
+          <p class="door-num">03</p>
+          <h2 class="door-title"><a href="../la-maison/">La Maison <span aria-hidden="true">→</span></a></h2>
+          <p class="door-desc">Une maison indépendante, née en 1999, et son engagement culturel.</p>
+          <ul><li><a href="../la-maison/">Notre histoire</a></li><li><a href="../la-maison/#engagement-culturel">Engagement culturel</a></li><li><a href="../mentions-legales/">Gouvernance et mentions légales</a></li></ul>
+        </section>
+    </div>
+    <div class="portes-foot">
+      <div class="wrap">
+        <span>Un appel d’offres en vue ? Avis go/no-go motivé sous 48 heures ouvrées, sans engagement.</span>
+        <a href="mailto:pmcolpin@gucat.co?subject=DCE%20%E2%80%94%20demande%20de%20diagnostic">Envoyer un DCE →</a>
       </div>
-      <a href="../analyses/">Analyses</a>
-      <a href="../la-maison/">La Maison</a>
-    </nav>
-    <div class="tools">
-      <a class="contact" href="mailto:pmcolpin@gucat.co">Contact</a>
-      <span class="lang" title="Versions anglaise et italienne en préparation"><b>FR</b></span>
     </div>
   </div>
 </header>
+<script src="../assets/js/menu.js" defer></script>
 <main id="contenu">
 <section class="page-hero">
   
