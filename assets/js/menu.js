@@ -57,3 +57,17 @@
   document.addEventListener('click', function (e) { if (isOpen() && !header.contains(e.target)) close(); });
   header.addEventListener('focusout', function (e) { if (e.relatedTarget && !header.contains(e.relatedTarget)) close(); });
 })();
+
+/* Œuvre animée : bouton pause/lecture, respect de « réduire les animations » */
+(function () {
+  document.querySelectorAll('.motion-frame').forEach(function (f) {
+    var v = f.querySelector('video'), b = f.querySelector('.motion-toggle');
+    if (!v || !b) return;
+    function set(paused) {
+      b.setAttribute('aria-pressed', paused ? 'true' : 'false');
+      b.setAttribute('aria-label', paused ? 'Lire la vidéo' : 'Mettre la vidéo en pause');
+    }
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { v.removeAttribute('autoplay'); v.pause(); set(true); }
+    b.addEventListener('click', function () { if (v.paused) { v.play(); set(false); } else { v.pause(); set(true); } });
+  });
+})();

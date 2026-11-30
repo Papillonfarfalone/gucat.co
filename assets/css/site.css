@@ -221,3 +221,12 @@ figcaption{font-size:13px;color:var(--on-ink-muted)}
   .page-hero.has-img::after{background:linear-gradient(180deg,rgba(15,27,45,.55) 0%,rgba(15,27,45,.93) 55%)}
   .gallery{grid-template-columns:repeat(2,1fr);gap:16px}
 }
+
+/* Œuvre animée (accueil, engagement culturel) */
+.motion-frame{position:relative;width:100%;max-width:440px;background:#000}
+.motion-video{display:block;width:100%;aspect-ratio:1080/1428;object-fit:cover}
+.motion-toggle{position:absolute;right:12px;bottom:12px;width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.6);background:rgba(15,27,45,.55);cursor:pointer;display:grid;place-items:center;opacity:.75;transition:opacity .2s}
+.motion-toggle:hover,.motion-toggle:focus-visible{opacity:1}
+.motion-toggle span{width:12px;height:14px;border-left:4px solid #fff;border-right:4px solid #fff}
+.motion-toggle[aria-pressed="true"] span{width:0;height:0;border-style:solid;border-width:8px 0 8px 13px;border-color:transparent transparent transparent #fff;margin-left:3px}
+.motion figcaption{align-self:center}
