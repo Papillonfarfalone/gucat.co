@@ -230,3 +230,18 @@ figcaption{font-size:13px;color:var(--on-ink-muted)}
 .utility .lang a{color:var(--on-ink-muted)}
 .utility .lang a:hover{color:#fff}
 .subnav a[aria-current="page"]{color:var(--ink)}
+
+/* Restructuring : offre globale, deux voies, cartes */
+.offer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0 32px;margin-top:8px}
+.offer-grid > div{border-top:1px solid var(--rule);padding:18px 0 20px}
+.offer-grid h3{font-size:18px;font-weight:600;color:var(--ink);margin-bottom:6px}
+.offer-grid p{font-size:15px;color:var(--text);line-height:1.55}
+.tracks{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:8px}
+.tracks > div{background:var(--stone);border-top:3px solid var(--ink);padding:22px 24px}
+.tracks h3{font-size:19px;font-weight:600;color:var(--ink);margin:4px 0 8px}
+.tracks p{font-size:15px}
+.rs-cards{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+.pillar.featured{background:var(--ink);color:var(--on-ink);border-top-color:var(--accent);padding:28px 28px 32px}
+.pillar.featured .num{color:var(--on-ink-muted)}
+.pillar.featured h3,.pillar.featured a{color:#fff}
+@media (max-width:900px){.rs-cards{grid-template-columns:1fr}}
