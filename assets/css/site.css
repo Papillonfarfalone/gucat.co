@@ -222,3 +222,11 @@ figcaption{font-size:13px;color:var(--on-ink-muted)}
   .gallery{grid-template-columns:repeat(2,1fr);gap:16px}
 }
 
+
+/* Multilingue, groupes du menu, sous-navigation */
+.door-group{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:8px 0 0}
+.door-group + ul{margin-top:4px}
+.utility .lang{display:inline-flex;gap:10px}
+.utility .lang a{color:var(--on-ink-muted)}
+.utility .lang a:hover{color:#fff}
+.subnav a[aria-current="page"]{color:var(--ink)}
