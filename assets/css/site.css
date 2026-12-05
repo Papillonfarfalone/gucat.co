@@ -245,3 +245,5 @@ figcaption{font-size:13px;color:var(--on-ink-muted)}
 .pillar.featured .num{color:var(--on-ink-muted)}
 .pillar.featured h3,.pillar.featured a{color:#fff}
 @media (max-width:900px){.rs-cards{grid-template-columns:1fr}}
+.ohzho-note{margin-top:48px;border-top:1px solid var(--rule);padding-top:24px;max-width:780px;display:flex;flex-direction:column;gap:10px}
+.ohzho-note a{font-weight:600}
