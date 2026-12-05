@@ -247,3 +247,8 @@ figcaption{font-size:13px;color:var(--on-ink-muted)}
 @media (max-width:900px){.rs-cards{grid-template-columns:1fr}}
 .ohzho-note{margin-top:48px;border-top:1px solid var(--rule);padding-top:24px;max-width:780px;display:flex;flex-direction:column;gap:10px}
 .ohzho-note a{font-weight:600}
+/* Bandeau des repères en cinq blocs */
+.cols-5{display:grid;grid-template-columns:repeat(5,1fr);gap:28px}
+.cols-5 .fig{font-size:30px;line-height:1.15;margin-bottom:8px}
+@media (max-width:1100px){.cols-5{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:700px){.cols-5{grid-template-columns:1fr 1fr}.cols-5 .fig{font-size:26px}}
