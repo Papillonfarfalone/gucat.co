@@ -252,3 +252,4 @@ figcaption{font-size:13px;color:var(--on-ink-muted)}
 .cols-5 .fig{font-size:30px;line-height:1.15;margin-bottom:8px}
 @media (max-width:1100px){.cols-5{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:700px){.cols-5{grid-template-columns:1fr 1fr}.cols-5 .fig{font-size:26px}}
+.pillars-3{gap:40px}
